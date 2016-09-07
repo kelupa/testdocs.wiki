@@ -1,0 +1,7 @@
+h1. Hola mundo
+
+{{>toc}}
+
+h2. otra 
+
+Hola mundo total.
